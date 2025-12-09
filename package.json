@@ -1,0 +1,18 @@
+{
+  "name": "arbitrum-escrow-hardhat",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "npx hardhat test",
+    "deploy": "npx hardhat run scripts/deploy.js --network arbitrumSepolia",
+    "simulate": "npx hardhat run scripts/simulate-flow.js",
+    "bot": "npx hardhat run scripts/relayer-bot.js --network arbitrumSepolia"
+  },
+  "devDependencies": {
+    "@dappsoverapps.com/hardhat-patch": "^0.1.2",
+    "@nomicfoundation/hardhat-ethers": "^3.0.5",
+    "chai": "^4.3.7",
+    "dotenv": "^16.3.1",
+    "ethers": "^6.10.0",
+    "hardhat": "^2.22.5"
+  }
+}

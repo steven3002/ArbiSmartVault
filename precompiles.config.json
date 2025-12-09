@@ -1,0 +1,15 @@
+{
+  "arbSysChainId": 42161,
+  "runtime": "evm", 
+  "gas": {
+    "pricesInWei": [
+      "100000000",      
+      "100000000",      
+      "2000000000000",  
+      "100000000",      
+      "0",              
+      "1"               
+    ]
+  },
+  "seedFromNitro": false
+}
